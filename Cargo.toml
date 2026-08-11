@@ -94,3 +94,12 @@ url = { version = "2.5" }
 
 [workspace.metadata.cargo-machete]
 ignored = ["datafusion-federation"]
+
+[patch.crates-io]
+datafusion = { version = "56", git = "https://github.com/twintag/datafusion", branch = "twintag-df56" }
+datafusion-federation = { version = "0.6", git = "https://github.com/twintag/datafusion-federation", branch = "twintag-df56" }
+datafusion-expr = { version = "56", git = "https://github.com/twintag/datafusion", branch = "twintag-df56" }
+datafusion-ffi = { version = "56", git = "https://github.com/twintag/datafusion", branch = "twintag-df56" }
+datafusion-proto = { version = "56", git = "https://github.com/twintag/datafusion", branch = "twintag-df56" }
+datafusion-physical-expr = { version = "56", git = "https://github.com/twintag/datafusion", branch = "twintag-df56" }
+datafusion-physical-plan = { version = "56", git = "https://github.com/twintag/datafusion", branch = "twintag-df56" }
